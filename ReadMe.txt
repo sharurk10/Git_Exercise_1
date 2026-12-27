@@ -15,3 +15,9 @@ Basic Git Commands
 5. git log - Displays commit history.
 
 This is my second update to the repository.
+
+Branching and Merging
+
+This update is created in the Updated_ReadMe branch.
+Git branches allow developers to work on different features independently.
+Changes can be merged into the main branch after completion.

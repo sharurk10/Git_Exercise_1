@@ -21,3 +21,11 @@ Branching and Merging
 This update is created in the Updated_ReadMe branch.
 Git branches allow developers to work on different features independently.
 Changes can be merged into the main branch after completion.
+
+
+
+GitHub Collaboration
+
+This section demonstrates GitHub collaboration.
+A feature branch is used to develop changes independently.
+The changes will be pushed to GitHub and submitted through a Pull Request.
